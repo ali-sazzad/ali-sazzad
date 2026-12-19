@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Shiftline: Open right. Close clean. Prove it every shift."><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#010403"/><stop offset="1" stop-color="#03120A"/></linearGradient>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3DE08A"/><stop offset=".5" stop-color="#2FE0B0"/><stop offset="1" stop-color="#E2FF7A"/></linearGradient>
+<filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+<pattern id="d" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" fill-opacity=".09"/></pattern></defs>
+<clipPath id="r"><rect width="1200" height="380" rx="22"/></clipPath>
+<g clip-path="url(#r)"><rect width="1200" height="380" fill="url(#bg)"/><rect width="1200" height="380" fill="url(#d)"/>
+<g filter="url(#b)"><ellipse cx="980" cy="120" rx="260" ry="130" fill="#B5D86A" fill-opacity=".28"><animateTransform attributeName="transform" type="translate" values="0 0;-120 40;0 0" dur="12s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="160" cy="360" rx="240" ry="90" fill="#2EBD74" fill-opacity=".22"/></g>
+<rect width="9" height="380" fill="#B5D86A"/>
+<g transform="translate(60 40)"><rect width="260" height="40" rx="20" fill="#B5D86A" fill-opacity=".16" stroke="#B5D86A" stroke-opacity=".7"/>
+<circle cx="22" cy="20" r="6" fill="#B5D86A"><animate attributeName="opacity" values="1;.25;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="42" y="26" font-family="'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#B5D86A" letter-spacing="2">FEATURED · 01</text></g>
+<text x="60" y="150" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="78" font-weight="800" fill="#fff" letter-spacing="-2">Shiftline</text>
+<text x="60" y="198" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="url(#g)">Open right. Close clean. Prove it every shift.</text>
+<text x="60" y="240" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#d7e8de">Phone-friendly opening and closing checklists with temperature</text><text x="60" y="270" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#d7e8de">logs, signatures and PDF reports. No logins.</text>
+<g transform="translate(60 304)"><rect width="106" height="36" rx="18" fill="#B5D86A" fill-opacity=".16" stroke="#B5D86A" stroke-opacity=".75" stroke-width="1.5"/><text x="53" y="23.95" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="17" font-weight="700" fill="#fff">Next.js</text></g><g transform="translate(176 304)"><rect width="85" height="36" rx="18" fill="#B5D86A" fill-opacity=".16" stroke="#B5D86A" stroke-opacity=".75" stroke-width="1.5"/><text x="42.5" y="23.95" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="17" font-weight="700" fill="#fff">React</text></g><g transform="translate(271 304)"><rect width="137" height="36" rx="18" fill="#B5D86A" fill-opacity=".16" stroke="#B5D86A" stroke-opacity=".75" stroke-width="1.5"/><text x="68.5" y="23.95" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="17" font-weight="700" fill="#fff">TypeScript</text></g>
+<text x="470" y="329" font-family="'JetBrains Mono',Consolas,monospace" font-size="20" font-weight="700" fill="#B5D86A">VIEW LIVE ↗</text>
+<g transform="translate(740 40) rotate(-5)">
+<rect width="250" height="118" rx="8" fill="#F2EFE6"/>
+<rect x="0" y="0" width="250" height="118" rx="8" fill="none" stroke="#0b1f14" stroke-opacity=".12"/>
+<text x="16" y="26" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#6b7a70">NO. 01</text>
+<rect x="168" y="12" width="66" height="22" rx="4" fill="#D8452A"/><text x="201" y="28" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#fff">OPENING</text>
+<text x="16" y="66" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#0b1f14">FOH Opening</text>
+<rect x="16" y="86" width="170" height="10" rx="5" fill="#0b1f14" fill-opacity=".12"/>
+<rect x="16" y="86" width="0" height="10" rx="5" fill="#16a34a"><animate attributeName="width" values="0;170;170" keyTimes="0;.35;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="234" y="96" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#0b1f14">25/25</text>
+<g transform="translate(176 46) rotate(-10)"><rect width="66" height="26" rx="4" fill="none" stroke="#16a34a" stroke-width="2.5"/><text x="33" y="19" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="13" font-weight="800" fill="#16a34a">DONE</text></g>
+</g>
+<g transform="translate(850 150) rotate(4)">
+<rect width="250" height="118" rx="8" fill="#F2EFE6"/>
+<rect x="0" y="0" width="250" height="118" rx="8" fill="none" stroke="#0b1f14" stroke-opacity=".12"/>
+<text x="16" y="26" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#6b7a70">NO. 03</text>
+<rect x="168" y="12" width="66" height="22" rx="4" fill="#D8452A"/><text x="201" y="28" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#fff">OPENING</text>
+<text x="16" y="66" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#0b1f14">BOH Opening</text>
+<rect x="16" y="86" width="170" height="10" rx="5" fill="#0b1f14" fill-opacity=".12"/>
+<rect x="16" y="86" width="0" height="10" rx="5" fill="#16a34a"><animate attributeName="width" values="0;100;100" keyTimes="0;.35;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="234" y="96" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#0b1f14">17/29</text>
+
+</g>
+<g transform="translate(720 236) rotate(-2)">
+<rect width="250" height="118" rx="8" fill="#F2EFE6"/>
+<rect x="0" y="0" width="250" height="118" rx="8" fill="none" stroke="#0b1f14" stroke-opacity=".12"/>
+<text x="16" y="26" font-family="'JetBrains Mono',Consolas,monospace" font-size="12" fill="#6b7a70">NO. 02</text>
+<rect x="168" y="12" width="66" height="22" rx="4" fill="#13201a"/><text x="201" y="28" text-anchor="middle" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700" fill="#fff">CLOSING</text>
+<text x="16" y="66" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#0b1f14">FOH Closing</text>
+<rect x="16" y="86" width="170" height="10" rx="5" fill="#0b1f14" fill-opacity=".12"/>
+<rect x="16" y="86" width="0" height="10" rx="5" fill="#16a34a"><animate attributeName="width" values="0;70;70" keyTimes="0;.35;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="234" y="96" text-anchor="end" font-family="'JetBrains Mono',Consolas,monospace" font-size="15" font-weight="700" fill="#0b1f14">9/22</text>
+
+</g>
+</g>
+<rect x=".75" y=".75" width="1198.5" height="378.5" rx="22" fill="none" stroke="#B5D86A" stroke-opacity=".5" stroke-width="1.5"/></svg>

@@ -39,27 +39,24 @@
 <!-- Projects -->
 <p align="center"><img src="./assets/t-projects.svg" width="100%" alt="Selected work" /></p>
 
+<p align="center">
+  <a href="https://daily-shift-checklists-aus.vercel.app"><img src="./assets/feat-shiftline.svg" width="100%" alt="Shiftline Checklists: open right, close clean, prove it every shift" /></a><br/>
+  <a href="https://daily-shift-checklists-aus.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-B5D86A?style=flat-square&labelColor=030A06" alt="Live site" /></a>
+</p>
+
 <table align="center">
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://daily-shift-checklists-aus.vercel.app"><img src="./assets/work-2.svg" alt="Shiftline Checklists" /></a><br/>
-      <a href="https://daily-shift-checklists-aus.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-B5D86A?style=flat-square&labelColor=030A06" alt="Live site" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://teamredesign.com"><img src="./assets/work-1.svg" alt="Team Redesign" /></a><br/>
+    <td width="33%" valign="top">
+      <a href="https://teamredesign.com"><img src="./assets/grid-team.svg" width="100%" alt="Team Redesign" /></a><br/>
       <a href="https://teamredesign.com"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-2EBD74?style=flat-square&labelColor=030A06" alt="Live site" /></a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://hotelheralodge.com"><img src="./assets/work-3.svg" alt="Hotel Hera Lodge" /></a><br/>
-      <a href="https://hotelheralodge.com"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-1A9E7C?style=flat-square&labelColor=030A06" alt="Live site" /></a>
-      <a href="https://github.com/teamredesignx/hotelheralodge-website"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&logo=github" alt="Source" /></a>
+    <td width="33%" valign="top">
+      <a href="https://hotelheralodge.com"><img src="./assets/grid-hotel.svg" width="100%" alt="Hotel Hera Lodge" /></a><br/>
+      <a href="https://hotelheralodge.com"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-1A9E7C?style=flat-square&labelColor=030A06" alt="Live site" /></a> <a href="https://github.com/teamredesignx/hotelheralodge-website"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&labelColor=030A06&logo=github" alt="Source" /></a>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://reserve.hotelheralodge.com"><img src="./assets/work-4.svg" alt="Hera Lodge Reservations" /></a><br/>
-      <a href="https://reserve.hotelheralodge.com"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-6FAE3B?style=flat-square&labelColor=030A06" alt="Live site" /></a>
-      <a href="https://github.com/teamredesignx/hhl-reservations"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&logo=github" alt="Source" /></a>
+    <td width="33%" valign="top">
+      <a href="https://reserve.hotelheralodge.com"><img src="./assets/grid-reservations.svg" width="100%" alt="HHL Reservations" /></a><br/>
+      <a href="https://reserve.hotelheralodge.com"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-6FAE3B?style=flat-square&labelColor=030A06" alt="Live site" /></a> <a href="https://github.com/teamredesignx/hhl-reservations"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&labelColor=030A06&logo=github" alt="Source" /></a>
     </td>
   </tr>
 </table>

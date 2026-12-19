@@ -42,48 +42,24 @@
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ali-sazzad/job-track"><img src="./assets/project-1.svg" alt="Job Track" /></a><br/>
-      <a href="https://ali-sazzad.github.io/job-track/"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-2EBD74?style=flat-square&labelColor=030A06" alt="Live demo" /></a>
-      <a href="https://github.com/ali-sazzad/job-track"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&logo=github" alt="Source" /></a>
+      <a href="https://teamredesign.com"><img src="./assets/project-1.svg" alt="Team Redesign" /></a><br/>
+      <a href="https://teamredesign.com"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-2EBD74?style=flat-square&labelColor=030A06" alt="Live site" /></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ali-sazzad/digital-pragati"><img src="./assets/project-2.svg" alt="Digital Pragati" /></a><br/>
-      <a href="https://digital-pragati.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-1A9E7C?style=flat-square&labelColor=030A06" alt="Live demo" /></a>
-      <a href="https://github.com/ali-sazzad/digital-pragati"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&logo=github" alt="Source" /></a>
+      <a href="https://daily-shift-checklists-aus.vercel.app"><img src="./assets/project-2.svg" alt="Shiftline Checklists" /></a><br/>
+      <a href="https://daily-shift-checklists-aus.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-B5D86A?style=flat-square&labelColor=030A06" alt="Live site" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ali-sazzad/sitebazaar"><img src="./assets/project-3.svg" alt="SiteBazaar" /></a><br/>
-      <a href="https://sitebazaar.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-6FAE3B?style=flat-square&labelColor=030A06" alt="Live demo" /></a>
-      <a href="https://github.com/ali-sazzad/sitebazaar"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&logo=github" alt="Source" /></a>
+      <a href="https://hotelheralodge.com"><img src="./assets/project-3.svg" alt="Hotel Hera Lodge" /></a><br/>
+      <a href="https://hotelheralodge.com"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-1A9E7C?style=flat-square&labelColor=030A06" alt="Live site" /></a>
+      <a href="https://github.com/teamredesignx/hotelheralodge-website"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&logo=github" alt="Source" /></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://sazzadali-portfolio.vercel.app"><img src="./assets/project-4.svg" alt="Portfolio" /></a><br/>
-      <a href="https://sazzadali-portfolio.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-1F9D63?style=flat-square&labelColor=030A06" alt="Live demo" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ali-sazzad/portfolion2026"><img src="./assets/project-5.svg" alt="Portfolion 2026" /></a><br/>
-      <a href="https://portfolion2026.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-5FBF86?style=flat-square&labelColor=030A06" alt="Live demo" /></a>
-      <a href="https://github.com/ali-sazzad/portfolion2026"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&logo=github" alt="Source" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://daily-shift-checklists-aus.vercel.app"><img src="./assets/project-6.svg" alt="Shiftline Checklists" /></a><br/>
-      <a href="https://daily-shift-checklists-aus.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-B5D86A?style=flat-square&labelColor=030A06" alt="Live demo" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ali-sazzad/Makura-Site-Redesign"><img src="./assets/project-7.svg" alt="Makura Redesign" /></a><br/>
-      <a href="https://makura-site.vercel.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-2EBD74?style=flat-square&labelColor=030A06" alt="Live demo" /></a>
-      <a href="https://github.com/ali-sazzad/Makura-Site-Redesign"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&logo=github" alt="Source" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/ali-sazzad/job-application-tracker"><img src="./assets/project-8.svg" alt="Job Application Tracker" /></a><br/>
-      <a href="https://job-application-tracker-mu-ruby.vercel.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-1A9E7C?style=flat-square&labelColor=030A06" alt="Live demo" /></a>
-      <a href="https://github.com/ali-sazzad/job-application-tracker"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&logo=github" alt="Source" /></a>
+      <a href="https://reserve.hotelheralodge.com"><img src="./assets/project-4.svg" alt="Hera Lodge Reservations" /></a><br/>
+      <a href="https://reserve.hotelheralodge.com"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-6FAE3B?style=flat-square&labelColor=030A06" alt="Live site" /></a>
+      <a href="https://github.com/teamredesignx/hhl-reservations"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&logo=github" alt="Source" /></a>
     </td>
   </tr>
 </table>

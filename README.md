@@ -8,6 +8,7 @@
   <a href="https://www.linkedin.com/in/sazzadali/"><img src="https://img.shields.io/badge/LinkedIn-1A9E7C?style=for-the-badge&logo=linkedin&logoColor=030A06&labelColor=030A06" alt="LinkedIn" /></a>
   <a href="https://x.com/_sazzad_ali"><img src="https://img.shields.io/badge/X-6FAE3B?style=for-the-badge&logo=x&logoColor=030A06&labelColor=030A06" alt="X" /></a>
   <a href="https://www.instagram.com/craftcode_studio/"><img src="https://img.shields.io/badge/Instagram-1F9D63?style=for-the-badge&logo=instagram&logoColor=030A06&labelColor=030A06" alt="Instagram" /></a>
+  <a href="https://teamredesign.com"><img src="https://img.shields.io/badge/Team_Redesign-3DE08A?style=for-the-badge&logo=googlechrome&logoColor=030A06&labelColor=030A06" alt="Team Redesign" /></a>
   <a href="mailto:sazzadali@teamredesign.com"><img src="https://img.shields.io/badge/Email-B5D86A?style=for-the-badge&logo=gmail&logoColor=030A06&labelColor=030A06" alt="Email" /></a>
 </p>
 
@@ -22,11 +23,15 @@
   </a>
 </p>
 
+<p align="center">
+  Web developer &amp; UI designer. I design interfaces and build the code behind them, and I run <a href="https://teamredesign.com"><b>Team Redesign</b></a>, a website redesign studio.
+</p>
+
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <!-- About -->
 <p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami — Sazzad, full-stack engineer; focus on UI/UX, Web and AI; values accessibility, speed and detail; currently building Job Track, Digital Pragati and SiteBazaar." />
+  <img src="./assets/terminal.svg" width="100%" alt="Terminal: whoami — Sazzad, full-stack engineer; focus on UI/UX, Web and AI; values accessibility, speed and detail; currently building Team Redesign, Shiftline and Hotel Hera Lodge." />
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
@@ -54,9 +59,8 @@
       <a href="https://github.com/ali-sazzad/sitebazaar"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&logo=github" alt="Source" /></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ali-sazzad/sazzadali-portfolio"><img src="./assets/project-4.svg" alt="Portfolio" /></a><br/>
+      <a href="https://sazzadali-portfolio.vercel.app"><img src="./assets/project-4.svg" alt="Portfolio" /></a><br/>
       <a href="https://sazzadali-portfolio.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-1F9D63?style=flat-square&labelColor=030A06" alt="Live demo" /></a>
-      <a href="https://github.com/ali-sazzad/sazzadali-portfolio"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&logo=github" alt="Source" /></a>
     </td>
   </tr>
   <tr>
@@ -66,9 +70,8 @@
       <a href="https://github.com/ali-sazzad/portfolion2026"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&logo=github" alt="Source" /></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ali-sazzad/shareefs-checklists"><img src="./assets/project-6.svg" alt="Shareef's Checklists" /></a><br/>
+      <a href="https://daily-shift-checklists-aus.vercel.app"><img src="./assets/project-6.svg" alt="Shiftline Checklists" /></a><br/>
       <a href="https://daily-shift-checklists-aus.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-B5D86A?style=flat-square&labelColor=030A06" alt="Live demo" /></a>
-      <a href="https://github.com/ali-sazzad/shareefs-checklists"><img src="https://img.shields.io/badge/Source-08170F?style=flat-square&logo=github" alt="Source" /></a>
     </td>
   </tr>
   <tr>

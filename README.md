@@ -42,12 +42,12 @@
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://teamredesign.com"><img src="./assets/project-1.svg" alt="Team Redesign" /></a><br/>
-      <a href="https://teamredesign.com"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-2EBD74?style=flat-square&labelColor=030A06" alt="Live site" /></a>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://daily-shift-checklists-aus.vercel.app"><img src="./assets/project-2.svg" alt="Shiftline Checklists" /></a><br/>
       <a href="https://daily-shift-checklists-aus.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-B5D86A?style=flat-square&labelColor=030A06" alt="Live site" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://teamredesign.com"><img src="./assets/project-1.svg" alt="Team Redesign" /></a><br/>
+      <a href="https://teamredesign.com"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-2EBD74?style=flat-square&labelColor=030A06" alt="Live site" /></a>
     </td>
   </tr>
   <tr>

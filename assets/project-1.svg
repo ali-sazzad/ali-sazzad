@@ -6,11 +6,11 @@
 </defs>
 <rect x="2" y="2" width="576" height="206" rx="20" fill="url(#f)"/>
 <g clip-path="url(#r)"><rect width="580" height="210" fill="url(#glow)"/>
-  <text x="560" y="150" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="120" fill="#2EBD74" fill-opacity=".09">01</text>
+  <text x="560" y="150" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="120" fill="#2EBD74" fill-opacity=".09">02</text>
   <rect x="0" y="0" width="5" height="210" fill="#2EBD74"/></g>
 <rect x="2" y="2" width="576" height="206" rx="20" fill="none" stroke="#2EBD74" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="40 600"><animate attributeName="stroke-dashoffset" values="0;-640" dur="6s" repeatCount="indefinite"/></rect>
 <rect x="2" y="2" width="576" height="206" rx="20" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
-<text x="34" y="52" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" letter-spacing="3" fill="#2EBD74">PROJECT / 01</text>
+<text x="34" y="52" font-family="'JetBrains Mono','SF Mono',Consolas,'Courier New',monospace" font-size="12" letter-spacing="3" fill="#2EBD74">PROJECT / 02</text>
 
 <text x="34" y="78" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="25" fill="#FFFFFF">Team Redesign</text>
 <text x="34" y="98" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#A7C4B5">Website redesign studio: we rebuild confusing,</text><text x="34" y="120" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#A7C4B5">slow or outdated sites, in plain words.</text>

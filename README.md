@@ -1,5 +1,8 @@
+<h1 align="center">Sazzad Ali</h1>
+
 <p align="center">
-  <img src="./assets/masthead.svg" width="100%" alt="Sazzad Ali: web developer and UI designer. Next.js, TypeScript, UI/UX and AI-powered products. Open to work." />
+  Web developer &amp; UI designer<br/>
+  <sub>Next.js · TypeScript · UI/UX · AI-powered products</sub>
 </p>
 
 <p align="center">
@@ -16,10 +19,27 @@
 <h2 align="center">Selected work</h2>
 
 <p align="center">
-  <a href="https://shiftline.teamredesign.com"><img src="./assets/r-shiftline.svg" width="100%" alt="01 Shiftline Checklists: digital shift checklists for hospitality teams, at shiftline.teamredesign.com" /></a><br/>
-  <a href="https://teamredesign.com"><img src="./assets/r-team.svg" width="100%" alt="02 Team Redesign: website redesign studio, at teamredesign.com" /></a><br/>
-  <a href="https://hotelheralodge.com"><img src="./assets/r-hotel.svg" width="100%" alt="03 Hotel Hera Lodge: official website of a hotel in Tilganga, Kathmandu, at hotelheralodge.com" /></a><br/>
-  <a href="https://reserve.hotelheralodge.com"><img src="./assets/r-reservations.svg" width="100%" alt="04 HHL Reservations: online guest reservations for Hotel Hera Lodge, at reserve.hotelheralodge.com" /></a>
+  <b><a href="https://shiftline.teamredesign.com">Shiftline Checklists</a></b><br/>
+  Digital shift checklists for hospitality teams. PDF reports, no logins.<br/>
+  <sub>Next.js · React · TypeScript</sub>
+</p>
+
+<p align="center">
+  <b><a href="https://teamredesign.com">Team Redesign</a></b><br/>
+  Website redesign studio. We redesign confusing websites.<br/>
+  <sub>Next.js · React · TypeScript</sub>
+</p>
+
+<p align="center">
+  <b><a href="https://hotelheralodge.com">Hotel Hera Lodge</a></b><br/>
+  Official website of a hotel in Tilganga, Kathmandu.<br/>
+  <sub>Next.js · React · TypeScript</sub>
+</p>
+
+<p align="center">
+  <b><a href="https://reserve.hotelheralodge.com">HHL Reservations</a></b><br/>
+  Online guest reservations for Hotel Hera Lodge.<br/>
+  <sub>Next.js · PWA · Apps Script</sub>
 </p>
 
 <h2 align="center">Toolkit</h2>

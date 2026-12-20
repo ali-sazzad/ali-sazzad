@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-<a href="https://shiftline.teamredesign.com"><img src="./assets/card-shiftline.svg" width="65%" alt="Shiftline Checklists: opening and closing shift checklists for hospitality teams." /></a><a href="https://teamredesign.com"><img src="./assets/card-team.svg" width="32%" alt="Team Redesign: the website for our redesign studio." /></a><br/>
-<a href="https://hotelheralodge.com"><img src="./assets/card-hotel.svg" width="48%" alt="Hotel Hera Lodge: the website for Hotel Hera Lodge." /></a><a href="https://reserve.hotelheralodge.com"><img src="./assets/card-reservations.svg" width="48%" alt="Hera Lodge Reservations: online guest reservations for Hotel Hera Lodge." /></a>
+<a href="https://shiftline.teamredesign.com"><img src="./assets/card-shiftline.svg" width="64%" alt="Shiftline Checklists: opening and closing shift checklists for hospitality teams." /></a>&nbsp;<a href="https://teamredesign.com"><img src="./assets/card-team.svg" width="32%" alt="Team Redesign: the website for our redesign studio." /></a><br/>
+<a href="https://hotelheralodge.com"><img src="./assets/card-hotel.svg" width="47%" alt="Hotel Hera Lodge: the website for Hotel Hera Lodge." /></a>&nbsp;<a href="https://reserve.hotelheralodge.com"><img src="./assets/card-reservations.svg" width="47%" alt="Hera Lodge Reservations: online guest reservations for Hotel Hera Lodge." /></a>
 </p>
 
 <p align="center">

@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sazzadali-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2EBD74?style=for-the-badge&logo=googlechrome&logoColor=030A06&labelColor=030A06" alt="Portfolio" /></a>
+  <a href="https://sazzadali.dev"><img src="https://img.shields.io/badge/Portfolio-2EBD74?style=for-the-badge&logo=googlechrome&logoColor=030A06&labelColor=030A06" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/sazzadali/"><img src="https://img.shields.io/badge/LinkedIn-1A9E7C?style=for-the-badge&logo=linkedin&logoColor=030A06&labelColor=030A06" alt="LinkedIn" /></a>
   <a href="https://x.com/_sazzad_ali"><img src="https://img.shields.io/badge/X-6FAE3B?style=for-the-badge&logo=x&logoColor=030A06&labelColor=030A06" alt="X" /></a>
   <a href="https://www.instagram.com/craftcode_studio/"><img src="https://img.shields.io/badge/Instagram-1F9D63?style=for-the-badge&logo=instagram&logoColor=030A06&labelColor=030A06" alt="Instagram" /></a>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sazzadali-portfolio.vercel.app">
+  <a href="https://sazzadali.dev">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=700&color=2EBD74&center=true&vCenter=true&width=520&lines=Full-Stack+Engineer+%E2%80%A2+Frontend+%26+UI%2FUX;Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Tailwind;AI-powered+products%2C+built+with+care;Based+in+Australia+%F0%9F%87%A6%F0%9F%87%BA" alt="Full-Stack Engineer, Next.js, TypeScript, AI-powered products, Based in Australia" />
   </a>
 </p>
@@ -40,8 +40,8 @@
 <p align="center"><img src="./assets/t-projects.svg" width="100%" alt="Selected work" /></p>
 
 <p align="center">
-  <a href="https://daily-shift-checklists-aus.vercel.app"><img src="./assets/feat-shiftline.svg" width="100%" alt="Shiftline Checklists: open right, close clean, prove it every shift" /></a><br/>
-  <a href="https://daily-shift-checklists-aus.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-B5D86A?style=flat-square&labelColor=030A06" alt="Live site" /></a>
+  <a href="https://shiftline.teamredesign.com"><img src="./assets/feat-shiftline.svg" width="100%" alt="Shiftline Checklists: open right, close clean, prove it every shift" /></a><br/>
+  <a href="https://shiftline.teamredesign.com"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20Demo-B5D86A?style=flat-square&labelColor=030A06" alt="Live site" /></a>
 </p>
 
 <table align="center">

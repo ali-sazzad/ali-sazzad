@@ -2,11 +2,11 @@
 import fs from 'fs';
 import { personalBanner, row } from './ui.mjs';
 const out = 'assets/';
-fs.writeFileSync(out + 'banner.svg', personalBanner({
+fs.writeFileSync(out + 'masthead.svg', personalBanner({
   name: 'Sazzad Ali',
   role: 'Web developer & UI designer',
   line: 'Next.js · TypeScript · UI/UX · AI-powered products',
-  status: 'Open to work · Australia',
+  status: 'Open to work',
 }));
 [
   ['shiftline', 'Shiftline Checklists', 'Digital shift checklists for hospitality teams. PDF reports, no logins.', 'Next.js · React · TypeScript', 'shiftline.teamredesign.com', '#B5D86A'],

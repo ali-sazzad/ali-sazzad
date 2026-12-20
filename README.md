@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Sazzad Ali: web developer and UI designer. Next.js, TypeScript, UI/UX and AI-powered products. Open to work in Australia." />
+  <img src="./assets/masthead.svg" width="100%" alt="Sazzad Ali: web developer and UI designer. Next.js, TypeScript, UI/UX and AI-powered products. Open to work." />
 </p>
 
 <p align="center">
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  Full-stack engineer based in Australia. I design interfaces and build the code behind them,<br/>
+  Full-stack engineer. I design interfaces and build the code behind them,<br/>
   so what you get is easy to use and quick to load. I also run <a href="https://teamredesign.com">Team Redesign</a>, a website redesign studio.
 </p>
 
@@ -33,6 +33,6 @@
 <h2 align="center">Say hello</h2>
 
 <p align="center">
-  Open to work in Australia.<br/>
+  Open to work.<br/>
   <a href="mailto:sazzadali@teamredesign.com"><b>sazzadali@teamredesign.com</b></a>
 </p>

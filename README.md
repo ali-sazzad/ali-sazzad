@@ -1,58 +1,46 @@
-<h1 align="center">Sazzad Ali</h1>
+<div align="center">
 
-<p align="center">
-  Web developer &amp; UI designer<br/>
-  <sub>Next.js · TypeScript · UI/UX · AI-powered products</sub>
-</p>
+# Sazzad Ali
 
-<p align="center">
-  <a href="https://sazzadali.dev"><b>sazzadali.dev</b></a> &nbsp;·&nbsp;
-  <a href="https://teamredesign.com">Team Redesign</a> &nbsp;·&nbsp;
-  <a href="mailto:sazzadali@teamredesign.com">Email</a>
-</p>
+**Web developer & UI designer**
 
-<p align="center">
-  Full-stack engineer. I design interfaces and build the code behind them,<br/>
-  so what you get is easy to use and quick to load. I also run <a href="https://teamredesign.com">Team Redesign</a>, a website redesign studio.
-</p>
+<sub>Next.js · TypeScript · UI/UX · AI-powered products</sub>
 
-<h2 align="center">Selected work</h2>
+[**sazzadali.dev**](https://sazzadali.dev) &nbsp;·&nbsp; [Team Redesign](https://teamredesign.com) &nbsp;·&nbsp; [Email](mailto:sazzadali@teamredesign.com)
 
-<p align="center">
-  <b><a href="https://shiftline.teamredesign.com">Shiftline Checklists</a></b><br/>
-  Digital shift checklists for hospitality teams. PDF reports, no logins.<br/>
-  <sub>Next.js · React · TypeScript</sub>
-</p>
+</div>
 
-<p align="center">
-  <b><a href="https://teamredesign.com">Team Redesign</a></b><br/>
-  Website redesign studio. We redesign confusing websites.<br/>
-  <sub>Next.js · React · TypeScript</sub>
-</p>
+<br/>
 
-<p align="center">
-  <b><a href="https://hotelheralodge.com">Hotel Hera Lodge</a></b><br/>
-  Official website of a hotel in Tilganga, Kathmandu.<br/>
-  <sub>Next.js · React · TypeScript</sub>
-</p>
+### About
 
-<p align="center">
-  <b><a href="https://reserve.hotelheralodge.com">HHL Reservations</a></b><br/>
-  Online guest reservations for Hotel Hera Lodge.<br/>
-  <sub>Next.js · PWA · Apps Script</sub>
-</p>
+Full-stack engineer. I design interfaces and build the code behind them, so what you get is easy to use and quick to load. I also run [Team Redesign](https://teamredesign.com), a website redesign studio.
 
-<h2 align="center">Toolkit</h2>
+<br/>
 
-<p align="center">
-  <b>Frontend</b> &nbsp;TypeScript · JavaScript · React · Next.js · Tailwind CSS · Vite · HTML5 · CSS3<br/>
-  <b>Backend &amp; data</b> &nbsp;Node.js · Express · Python · Java · MongoDB · PostgreSQL · MySQL · Firebase · Supabase<br/>
-  <b>Tools &amp; design</b> &nbsp;Git · GitHub · VS Code · IntelliJ · PyCharm · Figma · Photoshop · Illustrator · After Effects
-</p>
+### Selected work
 
-<h2 align="center">Say hello</h2>
+| &nbsp; | Project | What it is | Stack |
+|:-:|:--|:--|:--|
+| **01** | [**Shiftline Checklists**](https://shiftline.teamredesign.com)<br/><sub>shiftline.teamredesign.com</sub> | Digital shift checklists for hospitality teams. PDF reports, no logins. | `Next.js` `React` `TypeScript` |
+| **02** | [**Team Redesign**](https://teamredesign.com)<br/><sub>teamredesign.com</sub> | Website redesign studio. We redesign confusing websites. | `Next.js` `React` `TypeScript` |
+| **03** | [**Hotel Hera Lodge**](https://hotelheralodge.com)<br/><sub>hotelheralodge.com</sub> | Official website of a hotel in Tilganga, Kathmandu. | `Next.js` `React` `TypeScript` |
+| **04** | [**HHL Reservations**](https://reserve.hotelheralodge.com)<br/><sub>reserve.hotelheralodge.com</sub> | Online guest reservations for Hotel Hera Lodge. | `Next.js` `PWA` `Apps Script` |
 
-<p align="center">
-  Open to work.<br/>
-  <a href="mailto:sazzadali@teamredesign.com"><b>sazzadali@teamredesign.com</b></a>
-</p>
+<br/>
+
+### Toolkit
+
+| Area | Tools |
+|:--|:--|
+| **Frontend** | TypeScript · JavaScript · React · Next.js · Tailwind CSS · Vite · HTML5 · CSS3 |
+| **Backend & data** | Node.js · Express · Python · Java · MongoDB · PostgreSQL · MySQL · Firebase · Supabase |
+| **Tools & design** | Git · GitHub · VS Code · IntelliJ · PyCharm · Figma · Photoshop · Illustrator · After Effects |
+
+<br/>
+
+<div align="center">
+
+**Open to work** &nbsp;·&nbsp; [sazzadali@teamredesign.com](mailto:sazzadali@teamredesign.com)
+
+</div>

@@ -4,8 +4,6 @@
 
 <p align="center">
   <a href="https://sazzadali.dev"><b>sazzadali.dev</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/sazzadali/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://x.com/_sazzad_ali">X</a> &nbsp;·&nbsp;
   <a href="https://teamredesign.com">Team Redesign</a> &nbsp;·&nbsp;
   <a href="mailto:sazzadali@teamredesign.com">Email</a>
 </p>

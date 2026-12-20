@@ -14,7 +14,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ali-sazzad&style=for-the-badge&color=2EBD74&labelColor=030A06&label=PROFILE+VIEWS" alt="Profile views" />
-  <a href="https://github.com/ali-sazzad?tab=followers"><img src="https://img.shields.io/github/followers/ali-sazzad?style=for-the-badge&logo=github&label=Follow&color=1A9E7C&labelColor=030A06" alt="Follow @ali-sazzad on GitHub" /></a>
+  <a href="https://github.com/ali-sazzad?tab=followers"><img src="https://img.shields.io/github/followers/ali-sazzad?style=for-the-badge&logo=github&label=Followers&color=1A9E7C&labelColor=030A06" alt="Follow @ali-sazzad on GitHub" /></a>
 </p>
 
 <p align="center">

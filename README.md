@@ -1,44 +1,34 @@
-<div align="center">
+<p align="center">
+  <a href="https://sazzadali.dev"><img src="./assets/portfolio-header.svg" width="100%" alt="Hi, I'm Sazzad Ali. Web developer and UI designer. I design and build websites that speak." /></a>
+</p>
 
-<img src="./assets/portfolio-header.svg" width="100%" alt="Hi, I'm Sazzad Ali. Web developer and UI designer. I design and build websites that speak." />
+<p align="center">
+  <a href="https://sazzadali.dev"><b>sazzadali.dev</b></a> &nbsp;·&nbsp;
+  <a href="https://teamredesign.com">Team Redesign</a> &nbsp;·&nbsp;
+  <a href="mailto:sazzadali@teamredesign.com">Email</a>
+</p>
 
-<sub>Next.js · TypeScript · UI/UX · AI-powered products</sub>
+<p align="center">
+  <img src="./assets/work-heading.svg" width="100%" alt="Selected work: projects I've designed and built. Websites and apps built with Team Redesign, for clients and for ourselves." />
+</p>
 
-[**sazzadali.dev**](https://sazzadali.dev) &nbsp;·&nbsp; [Team Redesign](https://teamredesign.com) &nbsp;·&nbsp; [Email](mailto:sazzadali@teamredesign.com)
+<p align="center">
+<a href="https://shiftline.teamredesign.com"><img src="./assets/card-shiftline.svg" width="65%" alt="Shiftline Checklists: opening and closing shift checklists for hospitality teams." /></a><a href="https://teamredesign.com"><img src="./assets/card-team.svg" width="32%" alt="Team Redesign: the website for our redesign studio." /></a><br/>
+<a href="https://hotelheralodge.com"><img src="./assets/card-hotel.svg" width="48%" alt="Hotel Hera Lodge: the website for Hotel Hera Lodge." /></a><a href="https://reserve.hotelheralodge.com"><img src="./assets/card-reservations.svg" width="48%" alt="Hera Lodge Reservations: online guest reservations for Hotel Hera Lodge." /></a>
+</p>
 
-</div>
+<p align="center">
+  <img src="./assets/about.svg" width="100%" alt="About: a design-minded web developer. I design interfaces and write the code behind them. Design, develop, deliver." />
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://teamredesign.com"><img src="./assets/studio.svg" width="100%" alt="Studio: I also run Team Redesign, a website redesign studio. Visit teamredesign.com." /></a>
+</p>
 
-### About
+<p align="center">
+  <a href="mailto:sazzadali@teamredesign.com"><img src="./assets/contact.svg" width="100%" alt="Contact: let's work together. sazzadali@teamredesign.com" /></a>
+</p>
 
-Full-stack engineer. I design interfaces and build the code behind them, so what you get is easy to use and quick to load. I also run [Team Redesign](https://teamredesign.com), a website redesign studio.
-
-<br/>
-
-### Selected work
-
-| &nbsp; | Project | What it is | Stack |
-|:-:|:--|:--|:--|
-| **01** | [**Shiftline Checklists**](https://shiftline.teamredesign.com)<br/><sub>shiftline.teamredesign.com</sub> | Digital shift checklists for hospitality teams. PDF reports, no logins. | `Next.js` `React` `TypeScript` |
-| **02** | [**Team Redesign**](https://teamredesign.com)<br/><sub>teamredesign.com</sub> | Website redesign studio. We redesign confusing websites. | `Next.js` `React` `TypeScript` |
-| **03** | [**Hotel Hera Lodge**](https://hotelheralodge.com)<br/><sub>hotelheralodge.com</sub> | Official website of a hotel in Tilganga, Kathmandu. | `Next.js` `React` `TypeScript` |
-| **04** | [**HHL Reservations**](https://reserve.hotelheralodge.com)<br/><sub>reserve.hotelheralodge.com</sub> | Online guest reservations for Hotel Hera Lodge. | `Next.js` `PWA` `Apps Script` |
-
-<br/>
-
-### Toolkit
-
-| Area | Tools |
-|:--|:--|
-| **Frontend** | TypeScript · JavaScript · React · Next.js · Tailwind CSS · Vite · HTML5 · CSS3 |
-| **Backend & data** | Node.js · Express · Python · Java · MongoDB · PostgreSQL · MySQL · Firebase · Supabase |
-| **Tools & design** | Git · GitHub · VS Code · IntelliJ · PyCharm · Figma · Photoshop · Illustrator · After Effects |
-
-<br/>
-
-<div align="center">
-
-**Open to work** &nbsp;·&nbsp; [sazzadali@teamredesign.com](mailto:sazzadali@teamredesign.com)
-
-</div>
+<p align="center">
+  <sub><b>Toolkit</b> &nbsp;TypeScript · JavaScript · React · Next.js · Tailwind CSS · Node.js · Python · PostgreSQL · Supabase · Firebase · Git · Figma</sub>
+</p>

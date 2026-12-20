@@ -1,8 +1,6 @@
 <div align="center">
 
-# Sazzad Ali
-
-**Web developer & UI designer**
+<img src="./assets/portfolio-header.svg" width="100%" alt="Hi, I'm Sazzad Ali. Web developer and UI designer. I design and build websites that speak." />
 
 <sub>Next.js · TypeScript · UI/UX · AI-powered products</sub>
 
